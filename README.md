@@ -18,20 +18,6 @@ I care about software that is clean, understandable, maintainable, and actually 
 
 - Production-ready workflows involving Git, GitHub, Docker, Vercel, deployment configuration, and CI/CD foundations.
 
-## Selected Work
-
-### LoopSync — Music Streaming Platform
-
-A full-stack music platform built with Next.js, TypeScript, Supabase, and Tailwind CSS. The application includes music uploads, playlist management, personalized user libraries, authentication, authorization, and real-time database synchronization.
-
-### Parador — Property Booking Platform
-
-A full-stack property booking application built with Next.js, Prisma, NeonDB, Supabase Auth, and Tailwind CSS. The project focuses on dynamic property listings, relational data modeling, server-side rendering, role-based access, responsive user experience, and SEO-ready pages.
-
-### SMF Engineering — Business Website
-
-A performance-focused website for an industrial engineering contractor. The project presents electrical, fabrication, and turnkey project services through a responsive, SEO-ready interface designed for business users across India.
-
 ## Tech Stack
 
 **Languages:** JavaScript, TypeScript, SQL, HTML5, CSS3
