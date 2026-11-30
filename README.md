@@ -20,19 +20,17 @@ I care about software that is clean, understandable, maintainable, and actually 
 
 ## Tech Stack
 
-**Languages:** JavaScript, TypeScript, SQL, HTML5, CSS3
+**Languages:** JavaScript, TypeScript
 
-**Frontend:** React, Next.js, Tailwind CSS, Motion, TanStack Query, responsive design, server-side rendering
+**Frontend:** React, Next.js, Tailwind CSS, Motion, TanStack Query, GSAP
 
-**Backend:** Node.js, Express, REST APIs, tRPC, WebSockets, Socket.io, JWT, OAuth 2.0
+**Backend:** Node.js, Express, REST APIs, WebSockets, JWT
 
-**Databases:** PostgreSQL, MySQL, MongoDB, Prisma, relational data modeling
+**Databases:** PostgreSQL, MySQL, MongoDB, Prisma
 
 **Backend as a Service:** Appwrite, Supabase, Firebase, NeonDB
 
 **DevOps and Deployment:** Docker, Git, GitHub Actions, Vercel, Render, CI/CD pipelines
-
-**Architecture and Engineering:** API design, authentication, authorization, SSR, SSG, caching, performance optimization, reusable components, monorepos, Turborepo
 
 ## Currently Learning
 
